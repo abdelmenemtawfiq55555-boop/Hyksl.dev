@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-key="site-title">هيكسل | سجل أعمالك البرمجية</title>
+  
+  <meta name="description" content="مطور ويب متخصص في بناء حلول برمجية سريعة ومتجاوبة باستخدام أحدث التقنيات." />
+  <meta name="keywords" content="تطوير ويب, برمجة, HTML, CSS, JavaScript, Portfolio, هيكسل, HexelDev" />
+  <meta name="author" content="[اسمك هنا - لا تنسَ تغييره]" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl/Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="ar">
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      
+      <a href="#home" class="logo-image-container">
+          <img src="https://i.postimg.cc/P5BB1dY9/IMG-20251202-WA0001.png" alt="شعار الموقع - HexelDev" class="site-logo">
+      </a>
+      
+      <div class="lang-switcher">
+        <button id="lang-ar" class="lang-btn active" data-lang="ar">عربي</button>
+        <button id="lang-en" class="lang-btn" data-lang="en">English</button>
+      </div>
+      
+      <button class="nav-toggle" aria-label="فتح القائمة" id="navToggle">
+        ☰
+      </button>
+      <nav class="nav" id="mainNav">
+        <ul>
+          <li><a href="#home" data-key="nav-home">الرئيسية</a></li>
+          <li><a href="#features" data-key="nav-services">الخدمات</a></li>
+          <li><a href="#pricing" data-key="nav-pricing">الأسعار</a></li>
+          <li><a href="#gallery" data-key="nav-projects">المشاريع</a></li>
+          <li><a href="#contact" data-key="nav-contact">تواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 data-key="hero-h1">مطور ويب محترف جاهز لتحويل أفكارك إلى واقع 💡</h1>
+          <p data-key="hero-p">متخصص في بناء حلول برمجية سريعة، متجاوبة، ومتقنة باستخدام أحدث التقنيات وأفضل ممارسات الكود.</p>
+          <a href="#contact" class="btn" data-key="hero-contact-btn">تواصل لطلب الخدمة الآن</a>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="https://i.postimg.cc/GmPb4tSv/Whats-App-Image-2025-12-02-at-11-35-20-AM.jpg" alt="صورة شخصية للمطور" class="responsive-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <h2 data-key="sec-features-h2">ما أقدمه لك من خدمات برمجية</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-key="card1-h3">تطوير الواجهات الأمامية (Frontend)</h3>
+          <p data-key="card1-p">بناء واجهات مستخدم سريعة وجذابة باستخدام HTML5, CSS3, و JavaScript الحديثة، مع التركيز على سهولة الاستخدام.</p>
+        </article>
+        <article class="card">
+          <h3 data-key="card2-h3">تطوير الواجهات الخلفية (Backend)</h3>
+          <p data-key="card2-p">إنشاء بنية قوية وآمنة للموقع وإدارة قواعد البيانات وواجهات API لتشغيل التطبيق بكفاءة.</p>
+        </article>
+        <article class="card">
+          <h3 data-key="card3-h3">تصميم متجاوب (Responsive Design)</h3>
+          <p data-key="card3-p">ضمان عمل الموقع بشكل مثالي على جميع الأجهزة والشاشات المختلفة (موبايل، حاسوب، تابلت) دون أي مشاكل.</p>
+        </article>
+        <article class="card">
+          <h3 data-key="card4-h3">تحسين الأداء وكفاءة الكود</h3>
+          <p data-key="card4-p">كتابة كود نظيف ومحسّن لضمان سرعة تحميل فائقة وأداء مستدام للموقع يرضي محركات البحث والمستخدمين.</p>
+        </article>
+      </div>
+    </section>
+    
+    <section id="pricing" class="pricing container">
+        <h2 data-key="sec-pricing-h2">خطط الأسعار المناسبة لمشروعك</h2>
+        <p class="pricing-intro" data-key="pricing-intro">اختر الباقة التي تناسب حجم مشروعك وطبيعة الخدمات المطلوبة. جميع الأسعار تقديرية وقابلة للتفاوض حسب المتطلبات.</p>
+        
+        <div class="grid pricing-grid">
+            
+            <div class="pricing-card">
+                <h3 data-key="plan1-h3">الباقة الأساسية</h3>
+                <p class="plan-price" data-key="plan1-price">2,000 ريال</p>
+                <ul class="features-list">
+                    <li data-key="feat1-1"><i class="fas fa-check"></i> تصميم واجهة أمامية واحدة (Landing Page)</li>
+                    <li data-key="feat1-2"><i class="fas fa-check"></i> تصميم متجاوب لجميع الأجهزة</li>
+                    <li data-key="feat1-3"><i class="fas fa-check"></i> تحسين سرعة الأداء الأساسي</li>
+                    <li data-key="feat1-4" class="unavailable"><i class="fas fa-times"></i> دمج قواعد بيانات (Backend)</li>
+                    <li data-key="feat1-5" class="unavailable"><i class="fas fa-times"></i> صيانة ودعم فني متقدم</li>
+                </ul>
+                <a href="#contact" class="btn contact-price-btn" data-key="pricing-btn">تواصل للطلب</a>
+            </div>
+            
+            <div class="pricing-card recommended">
+                <h3 data-key="plan2-h3">الباقة المتوسطة (مُوصى بها)</h3>
+                <p class="plan-price" data-key="plan2-price">4,500 ريال</p>
+                <ul class="features-list">
+                    <li data-key="feat2-1"><i class="fas fa-check"></i> تطوير واجهات متعددة (3-5 صفحات)</li>
+                    <li data-key="feat2-2"><i class="fas fa-check"></i> تصميم متجاوب واحترافي</li>
+                    <li data-key="feat2-3"><i class="fas fa-check"></i> دمج قواعد بيانات بسيطة (Backend)</li>
+                    <li data-key="feat2-4"><i class="fas fa-check"></i> تحسينات SEO متقدمة</li>
+                    <li data-key="feat2-5" class="unavailable"><i class="fas fa-times"></i> تطوير تطبيقات ويب مخصصة</li>
+                </ul>
+                <a href="#contact" class="btn contact-price-btn" data-key="pricing-btn">تواصل للطلب</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3 data-key="plan3-h3">الباقة المتقدمة</h3>
+                <p class="plan-price" data-key="plan3-price">يتم التقييم</p>
+                <ul class="features-list">
+                    <li data-key="feat3-1"><i class="fas fa-check"></i> تطوير مشروع كامل مخصص</li>
+                    <li data-key="feat3-2"><i class="fas fa-check"></i> تصميم متجاوب واستراتيجي</li>
+                    <li data-key="feat3-3"><i class="fas fa-check"></i> تطوير واجهة خلفية شاملة (API & DB)</li>
+                    <li data-key="feat3-4"><i class="fas fa-check"></i> صيانة ودعم فني لمدة 3 أشهر</li>
+                    <li data-key="feat3-5"><i class="fas fa-check"></i> تدريب على استخدام النظام</li>
+                </ul>
+                <a href="#contact" class="btn contact-price-btn" data-key="pricing-btn">تواصل للطلب</a>
+            </div>
+
+            <div class="pricing-card support-plan">
+                <h3 data-key="plan4-h3">حل المشكلات البرمجية</h3>
+                <p class="plan-price" data-key="plan4-price">تبدأ من 500 ريال / الساعة</p>
+                <ul class="features-list">
+                    <li data-key="feat4-1"><i class="fas fa-check"></i> تشخيص سريع لأخطاء الكود (Debugging)</li>
+                    <li data-key="feat4-2"><i class="fas fa-check"></i> تحسين كفاءة وأداء الكود الموجود</li>
+                    <li data-key="feat4-3"><i class="fas fa-check"></i> معالجة مشاكل الأمن والثغرات الأساسية</li>
+                    <li data-key="feat4-4"><i class="fas fa-check"></i> دعم فني مخصص عبر جلسة عن بعد</li>
+                    <li data-key="feat4-5"><i class="fas fa-check"></i> حل مشكلات الـ Frontend والـ Backend</li>
+                </ul>
+                <a href="#contact" class="btn contact-price-btn" data-key="pricing-btn">تواصل للطلب</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery container">
+      <h2 data-key="sec-projects-h2">أحدث مشاريعي البرمجية</h2>
+      
+      <div class="filter-buttons" dir="ltr">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+      </div>
+
+      <div class="gallery-grid">
+        
+        <a href="#" target="_blank" class="g-item project-item frontend" data-lang-ar="مشروع 1: واجهة متجر إلكتروني" data-lang-en="Project 1: E-commerce UI" 
+           style="background-image: url('https://i.postimg.cc/B6KKVcVK/Whats-App-Image-2025-12-02-at-11-09-24-AM.jpg');">
+            <div class="project-overlay">
+                <h3 class="project-title">مشروع 1: واجهة متجر إلكتروني</h3>
+                <p class="project-category">Frontend & Design</p>
+            </div>
+        </a>
+        
+        <a href="#" target="_blank" class="g-item project-item backend" data-lang-ar="مشروع 2: نظام إدارة مستخدمين (API)" data-lang-en="Project 2: User Management API" style="background-image: url('https://i.postimg.cc/hvwmhQxW/Whats-App-Image-2025-12-02-at-10-55-01-AM.jpg');">
+            <div class="project-overlay">
+                <h3 class="project-title">مشروع 2: نظام إدارة مستخدمين (API)</h3>
+                <p class="project-category">Backend & Database</p>
+            </div>
+        </a>
+        
+        <a href="#" target="_blank" class="g-item project-item fullstack" data-lang-ar="مشروع 3: تطبيق ويب كامل للمهام" data-lang-en="Project 3: Fullstack To-Do App" style="background-image: url('https://i.postimg.cc/q7Pb9ggb/Whats-App-Image-2025-12-02-at-11-00-07-AM.jpg');">
+            <div class="project-overlay">
+                <h3 class="project-title">مشروع 3: تطبيق ويب كامل للمهام</h3>
+                <p class="project-category">Fullstack Development</p>
+            </div>
+        </a>
+        
+        <a href="#" target="_blank" class="g-item project-item frontend" data-lang-ar="مشروع 4: صفحة هبوط تسويقية" data-lang-en="Project 4: Marketing Landing Page" style="background-image: url('https://i.postimg.cc/hG0LDjGq/Whats-App-Image-2025-12-02-at-10-49-17-AM.jpg');">
+            <div class="project-overlay">
+                <h3 class="project-title">مشروع 4: صفحة هبوط تسويقية</h3>
+                <p class="project-category">Frontend & Optimization</p>
+            </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 data-key="sec-contact-h2">ابدأ مشروعك القادم معي!</h2>
+      
+      <p data-key="contact-instructions">للتواصل معنا: الرجاء إرسال رسالة توضح فكرتك البرمجية كاملة، وسنقوم بالرد عليك في أقرب وقت.</p>
+      
+      <div class="bank-details" dir="ltr" style="text-align: center; margin: 30px auto; padding: 15px; background: #334155; border-radius: 8px;">
+          <h3 style="color: var(--accent); margin-bottom: 5px;" data-key="iban-title">الدفع بالتحويل البنكي المباشر:</h3>
+          <p style="color: var(--white); font-weight: 700; font-size: 1.1rem; margin: 0;" data-key="iban-number">IBAN: SA13 3603 6036 0409 3350 3181</p>
+          <p style="color: var(--muted); font-size: 0.9rem; margin-top: 5px;" data-key="iban-note">الرجاء إرسال إيصال التحويل عبر النموذج التالي.</p>
+      </div>
+
+      <form id="contactForm" action="https://formspree.io/f/mzzngzwb" method="POST">
+        <div class="form-row">
+          <label for="name" data-key="form-name">الاسم كاملاً</label>
+          <input type="text" id="name" name="name" required minlength="2" />
+        </div>
+        <div class="form-row">
+          <label for="email" data-key="form-email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="form-row">
+          <label for="message" data-key="form-message">رسالتك (صف لنا مشروعك)</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        
+        <div class="form-row checkbox-row">
+            <input type="checkbox" id="privacyConsent" required />
+            <label for="privacyConsent" data-key="form-consent-text" style="display: inline;">
+                لقد قرأت وأوافق على <a href="privacy.html" target="_blank">سياسة الخصوصية</a> و <a href="terms.html" target="_blank">الشروط والأحكام</a>.
+            </label>
+        </div>
+        
+        <div class="form-row">
+          <button class="btn" type="submit" data-key="form-submit">إرسال طلب مشروع</button>
+        </div>
+        <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+        <div class="social-links">
+            
+            <a href="https://www.instagram.com/hyksldev?igsh=MW96aHlvZ2NhMHJvMQ==" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            
+            <a href="https://x.com/hyksl378114?t=uLH5Y7bgdzboXAP8J0JnRQ&s=09" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            
+            <a href="https://www.snapchat.com/add/hyksldev?share_id=_TIIx1YEqws&locale=ar-SA-u-nu-latn" target="_blank" aria-label="Snapchat"><i class="fab fa-snapchat-ghost"></i></a>
+
+            <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            
+        </div>
+        
+        <div class="footer-links">
+            <a href="privacy.html" data-key="footer-privacy-policy">سياسة الخصوصية</a>
+            <a href="terms.html" data-key="footer-terms">الشروط والأحكام</a>
+        </div>
+
+        <p>© <span id="year"></span> <span data-key="footer-text">كل الحقوق محفوظة تحت إدارة مطور هيكسل.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
